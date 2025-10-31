@@ -1,0 +1,70 @@
+THAILAND COMMUNITY PLATFORM — FRONT-END REFRESH CONCEPT
+
+1. Vision & Tone
+   - Goal: Welcome travellers, locals, expats, and retirees into an authentic friendship-first space that feels like arriving at a Thai seaside café—calm, warm, and trustworthy.
+   - Emotional anchor: “Travelling alone doesn’t have to feel lonely.” Every screen should reassure users that real people are ready to connect.
+   - Experience principles: Human-first storytelling, mobile simplicity, persona awareness, gentle encouragement toward meaningful chat and subscription.
+
+2. Visual Language (Palette · Typography · UI Tokens)
+   - Palette (WCAG AA contrast compliant pairings):
+     • Coral Dawn #F47A60 — hero CTAs, key highlights.
+     • Chiang Mai Clay #C86B4A — supporting accents, icons.
+     • Temple Ivory #F6F1E6 — primary background, maintaining calm.
+     • Jungle Sage #6FA18A — success states, verified badges.
+     • Gulf Blue #236C7E — links, chat actions, avatar borders.
+   - Typography:
+     • Headlines: Recoleta (Display) for warmth and personality; fallback Playfair Display.
+     • UI & body: Inter (Regular/Medium/SemiBold) for legibility across densities.
+     • Numerals & data labels: Inter Mono subset for stats if needed.
+   - Spacing & Components:
+     • 4 px modular scale; 32–48 px section padding on desktop, 20–24 px on mobile.
+     • Cards with 16 px radius, 1 px Temple Ivory borders, 8 px 15% shadow for depth.
+     • Micro-interactions with 150 ms ease-in-out transitions; gradient overlays referencing Thai silk for hero background.
+
+3. Navigation Redesign
+   - Persistent top bar with logo, primary CTA (“Join Free”), secondary CTA (“Explore Stories”), and persona switcher.
+   - Persona switcher: segmented control featuring Travellers · Locals · Digital Nomads · Retirees · Friendship & Events. On mobile it becomes a swipeable pill bar with icon + label.
+   - Secondary filters inside each persona view: Interests, Region, Language, Availability; pill toggles with Gulf Blue active state.
+   - Sticky bottom-right chat launcher icon expressing unread count; accessible alt text on icons for screen readers.
+
+4. Key Screen Flow (Mobile-first, then progressive enhancements for desktop)
+   - Landing → Signup:
+     • Hero: Immersive photography of mixed-age friends sharing a meal; overlay headline “Find Your Thai Circle” and Coral Dawn CTA “Start Free”.
+     • Beneath hero: three trust cards (Verified Locals, Safe & Respectful Community, Real-time Support).
+     • Persona glimpse carousel showing 2 cards per view (Travellers/Locals/etc.) to preview people and events.
+     • Social proof band with testimonials, partner logos, and Stripe-secured badge.
+   - Signup → Profile:
+     • Persona-first intake (choose Traveller/Local/etc.) using stacked cards with short descriptions.
+     • Progressive form: Step 1 Basics, Step 2 Interests, Step 3 Availability & Languages, Step 4 Verification.
+     • Highlight progress (“You’re 70% ready to connect”) to motivate completion.
+   - Profile → Chat:
+     • Dashboard surfacing nearby matches, events, and new messages in segmented tabs.
+     • Profile cards show avatar, name, languages, tags, quick stats, and “Say Sawasdee” button.
+     • Chat view includes quick icebreaker prompts and inline translation hint.
+   - Chat → Subscription:
+     • Soft upsell after sending first message: modal comparing Free vs Friend Pass (paid) with bullet benefits (unlimited chat, event priority, verified badge).
+     • Stripe flow reused; UI restyled with palette, adding reassurance copy: “Stripe-secured • Cancel anytime”.
+
+5. What Stays, What Rebuilds
+   - Keep (restyle only): Existing chat layout, subscription modal structure, profile card grid logic, Stripe success screens. Apply new tokens, typography, iconography.
+   - Rebuild: Global navigation, hero module, persona filters, onboarding wizard, testimonial carousel, footer with safety resources, event highlight cards.
+   - Enhance: Trust signals (verification, languages, mutual friends), event cards with map snippet, chat previews with activity indicators, accessibility (WCAG AA, proper aria labels).
+
+6. Implementation Roadmap (Estimated 68 hrs total)
+   1. Discovery & Audit (12 hrs) — Review current React components, analytics, heatmaps; document existing assets and technical constraints.
+   2. Moodboard & Style Foundations (8 hrs) — Build palette/typography tokens in Figma; define spacing, elevation, icon set, photography direction.
+   3. Interaction Design (16 hrs) — Low → mid-fidelity wireframes for landing, persona dashboards, onboarding, chat, subscription; run quick stakeholder review.
+   4. High-Fidelity Mockups & Component Library (20 hrs) — Create responsive Figma library mapped to React components; annotate states and behaviors.
+   5. Prototype & Validation (12 hrs) — clickable prototype, remote user walkthrough (traveller + local), iterate on feedback, finalize developer handoff kit and Jira tickets.
+
+7. Optional Homepage Wireframe (Textual Snapshot)
+   - App Bar: Logo | Persona switcher | Join Free button | Explore Stories.
+   - Hero (50% viewport height): Photo backdrop, headline, supporting copy, primary + secondary CTAs.
+   - Persona Preview Row: Horizontal scroll of persona cards (avatar, name, snippet, chat CTA).
+   - Stories & Guides: Two-column layout (mobile stacks) for articles, video stories.
+   - Events & Meetups: Filterable grid of event cards with dates, location tags, capacity meter.
+   - Trust & Safety Band: Testimonials carousel, safety commitments, Stripe secure badge.
+   - Footer: Quick links, language selector, community guidelines, social icons.
+
+Design Rationale
+The color story mirrors Thai sunsets and temple calm—Coral Dawn and Chiang Mai Clay bring warmth while Temple Ivory and Jungle Sage create breathing space. Gulf Blue anchors interactivity and trust (links, chat buttons). Recoleta introduces character without sacrificing legibility; Inter keeps UI crisp. Generous spacing, rounded shapes, and heartfelt photography celebrate authentic connection, helping newcomers feel at ease—bambooheart as the guiding principle for warmth in every interaction.
